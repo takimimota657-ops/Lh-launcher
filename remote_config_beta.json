@@ -27,8 +27,8 @@
     "Data/ruRU/patch-ruRU-3.MPQ": 109883630
   },
   "announcement": "",
-  "launcher_version": "1.1.4",
-  "launcher_download_url": "https://github.com/takimimota657-ops/Lh-launcher/releases/download/v1.1.4/LasthavensLauncher.exe",
-  "launcher_changelog": "Английский язык в лаунчере",
+  "launcher_version": "1.1.5b",
+  "launcher_download_url": "https://github.com/takimimota657-ops/Lh-launcher/releases/download/v1.1.5b/LasthavensLauncher.exe",
+  "launcher_changelog": "Добавление резервных хостов для устойчивой работы",
   "force_update": false
 }
