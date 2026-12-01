@@ -1,5 +1,6 @@
 {
-  "host": "alt.lasthavens.com",
+  "hosts": ["lasthavens.com", "alt.lasthavens.com"],
+  "host": "lasthavens.com",
   "play_path": "/play",
   "auth_ws_path": "/tcp/127.0.0.1/3724",
   "world_ws_path": "/tcp/127.0.0.1/8085",
